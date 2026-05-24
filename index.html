@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderlust — Туристичне Агентство</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Wanderlust</span>
+      </div>
+      <nav class="site-nav">
+        <a href="#">Напрямки</a>
+        <a href="#">Тури</a>
+        <a href="#">Про нас</a>
+        <a href="#">Контакти</a>
+      </nav>
+    </header>
+
+    <!-- MAIN LAYOUT (CSS Grid з іменованими зонами) -->
+    <main class="site-layout">
+
+      <!-- HERO / CONTENT -->
+      <section class="content-area">
+        <div class="hero-badge">Відкрий світ разом із нами</div>
+        <h1 class="hero-title">Подорожуй.<br/><em>Відчувай.<br/>Пам'ятай.</em></h1>
+        <p class="hero-text">
+          Ми створюємо незабутні маршрути по найкрасивіших куточках планети.
+          Від тихих островів до заповідних гірських вершин — твоя пригода починається тут.
+        </p>
+        <a href="#gallery" class="cta-btn">Переглянути тури</a>
+      </section>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar-area">
+        <div class="sidebar-widget">
+          <h3>Популярні напрямки</h3>
+          <ul>
+            <li>🌴 Балі, Індонезія</li>
+            <li>🏔️ Патагонія, Аргентина</li>
+            <li>🏛️ Санторіні, Греція</li>
+            <li>🌸 Кіото, Японія</li>
+            <li>🦁 Сафарі, Кенія</li>
+          </ul>
+        </div>
+        <div class="sidebar-widget contact-widget">
+          <h3>Зв'яжись з нами</h3>
+          <p>📞 +38 (044) 123-45-67</p>
+          <p>✉️ hello@wanderlust.ua</p>
+        </div>
+      </aside>
+
+      <!-- FOOTER -->
+      <footer class="footer-area">
+        <p>© 2024 Wanderlust — Туристичне агентство. Усі права захищені.</p>
+        <p>Ліцензія туроператора: ТУ-2024-0099</p>
+      </footer>
+
+    </main>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery">
+      <div class="gallery-header">
+        <h2>Наші Тури</h2>
+        <p>Дев'ять неповторних подорожей на ваш вибір</p>
+      </div>
+
+      <div class="gallery-grid">
+
+        <div class="card" style="--i:0">
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600')"></div>
+          <div class="card-body">
+            <span class="card-tag">Азія</span>
+            <h3>Балі, Індонезія</h3>
+            <p>Тераси рисових полів, священні храми та ідеальний серфінг.</p>
+            <div class="card-footer"><span class="price">від $1 290</span><span class="days">12 днів</span></div>
+          </div>
+        </div>
+
+        <div class="card" style="--i:1">
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600')"></div>
+          <div class="card-body">
+            <span class="card-tag">Океанія</span>
+            <h3>Мальдіви</h3>
+            <p>Бірюзові лагуни, бунгало над водою і кораловий рай.</p>
+            <div class="card-footer"><span class="price">від $2 100</span><span class="days">10 днів</span></div>
+          </div>
+        </div>
+
+        <div class="card" style="--i:2">
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600')"></div>
+          <div class="card-body">
+            <span class="card-tag">Європа</span>
+            <h3>Санторіні, Греція</h3>
+            <p>Біло-блакитні кікладські будиночки над Егейським морем.</p>
+            <div class="card-footer"><span class="price">від $980</span><span class="days">8 днів</span></div>
+          </div>
+        </div>
+
+        <div class="card" style="--i:3">
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1548199569-7b3e1db6de82?w=600')"></div>
+          <div class="card-body">
+            <span class="card-tag">Африка</span>
+            <h3>Сафарі, Кенія</h3>
+            <p>Велика п'ятірка, безкраї савани і зоряні ночі Масаї Мара.</p>
+            <div class="card-footer"><span class="price">від $3 400</span><span class="days">14 днів</span></div>
+          </div>
+        </div>
+
+        <!-- КАРТКА 5 — grid-area span 2×2 -->
+        <div class="card card--featured" style="--i:4">
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800')"></div>
+          <div class="card-body">
+            <span class="card-tag card-tag--featured">⭐ Хіт сезону</span>
+            <h3>Патагонія, Аргентина</h3>
+            <p>Льодовики, хмарочосні гори і дикий вітер на краю світу. Найепічніший трекінг вашого життя серед першозданної природи Анд.</p>
+            <div class="card-footer"><span class="price">від $4 200</span><span class="days">18 днів</span></div>
+          </div>
+          <div class="featured-ribbon">Featured</div>
+        </div>
+
+        <div class="card" style="--i:5">
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?w=600')"></div>
+          <div class="card-body">
+            <span class="card-tag">Азія</span>
+            <h3>Кіото, Японія</h3>
+            <p>Сезон сакури, старовинні храми та чайна церемонія.</p>
+            <div class="card-footer"><span class="price">від $1 850</span><span class="days">11 днів</span></div>
+          </div>
+        </div>
+
+        <div class="card" style="--i:6">
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600')"></div>
+          <div class="card-body">
+            <span class="card-tag">Південна Америка</span>
+            <h3>Мачу-Пікчу, Перу</h3>
+            <p>Загублене місто інків у серці Анд — містика та пригода.</p>
+            <div class="card-footer"><span class="price">від $2 700</span><span class="days">15 днів</span></div>
+          </div>
+        </div>
+
+        <div class="card" style="--i:7">
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600')"></div>
+          <div class="card-body">
+            <span class="card-tag">Океанія</span>
+            <h3>Бора-Бора</h3>
+            <p>Французька Полінезія — рай для закоханих і дайверів.</p>
+            <div class="card-footer"><span class="price">від $3 900</span><span class="days">9 днів</span></div>
+          </div>
+        </div>
+
+        <div class="card" style="--i:8">
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1531572753322-ad063cecc140?w=600')"></div>
+          <div class="card-body">
+            <span class="card-tag">Північна Америка</span>
+            <h3>Каньйони, США</h3>
+            <p>Великий Каньйон, Єллоустоун і дикий захід Америки.</p>
+            <div class="card-footer"><span class="price">від $1 600</span><span class="days">13 днів</span></div>
+          </div>
+        </div>
+
+      </div><!-- /gallery-grid -->
+    </section>
+
+  </div><!-- /page-wrapper -->
+
+</body>
+</html>
